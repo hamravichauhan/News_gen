@@ -1,105 +1,5 @@
 [
   {
-    "title": "AI agents can already move money \u2014 who is accountable when they get it wrong?",
-    "genre": "ALL",
-    "timestamp": "2026-11-29T11:35:01.616568"
-  },
-  {
-    "title": "Can AI agents maintain our software architecture documentation?",
-    "genre": "ALL",
-    "timestamp": "2026-11-29T11:35:02.220461"
-  },
-  {
-    "title": "Pok\u00e9mon TCG Mega Forces Tins are under market price at Amazon \u2014 save nearly $15",
-    "genre": "ALL",
-    "timestamp": "2026-11-29T11:35:02.605786"
-  },
-  {
-    "title": "Pots Money IBS exploit drains $5.71M in USDT on BNB Chain",
-    "genre": "ALL",
-    "timestamp": "2026-11-29T11:35:02.947421"
-  },
-  {
-    "title": "Musk says Google is interested in renting more computing capacity from SpaceX",
-    "genre": "ALL",
-    "timestamp": "2026-11-29T11:35:03.307367"
-  },
-  {
-    "title": "Brennan Lee Mulligan's Mom Wrote Some Truly Depraved Vampire Comics in the 1990s",
-    "genre": "ALL",
-    "timestamp": "2026-11-29T11:35:03.660603"
-  },
-  {
-    "title": "37 Years Later, the Best \u2018Calvin and Hobbes\u2019 Quote About Friendship Is Still a Heartwarming Classic",
-    "genre": "ALL",
-    "timestamp": "2026-11-29T11:35:04.012920"
-  },
-  {
-    "title": "8 Perfect Thriller Books That Hook You in the First 10 Pages",
-    "genre": "ALL",
-    "timestamp": "2026-11-29T11:35:04.354289"
-  },
-  {
-    "title": "Netflix's Next Big Video Game Adaptation Officially Brings a 30-Year-Old Supernatural Series to Life",
-    "genre": "ALL",
-    "timestamp": "2026-11-29T11:35:04.772586"
-  },
-  {
-    "title": "Zelda Switch 2 restock: Live restock updates at Amazon, Walmart, Target, and Best Buy (Nov. 29)",
-    "genre": "ALL",
-    "timestamp": "2026-11-29T11:35:05.163885"
-  },
-  {
-    "title": "ThreatsDay: 10M NGINX Services at Risk, 250+ Malicious Extensions, AI Server Hijacking + 17 More Stories",
-    "genre": "ALL",
-    "timestamp": "2026-11-29T16:46:59.633581"
-  },
-  {
-    "title": "Cyber Monday Apple Watch deals are actually really good: Our favorite deals start at just $179",
-    "genre": "ALL",
-    "timestamp": "2026-11-29T16:46:59.982317"
-  },
-  {
-    "title": "The tech blogger\u2019s portable espresso grinder of choice is on sale",
-    "genre": "ALL",
-    "timestamp": "2026-11-29T16:47:00.316903"
-  },
-  {
-    "title": "Here\u2019s what happened in crypto today",
-    "genre": "ALL",
-    "timestamp": "2026-11-29T16:47:00.678547"
-  },
-  {
-    "title": "Crypto ATM kiosks face potential January deadline in Massachusetts: Report",
-    "genre": "ALL",
-    "timestamp": "2026-11-29T16:47:01.012280"
-  },
-  {
-    "title": "Google search alternative Kagi launches Gmail rival",
-    "genre": "ALL",
-    "timestamp": "2026-11-29T16:47:01.293375"
-  },
-  {
-    "title": "RuneScape Hack Potentially Exposes Millions Of Player Account Emails",
-    "genre": "ALL",
-    "timestamp": "2026-11-29T16:47:01.615327"
-  },
-  {
-    "title": "Superconducting Qubits Reach 99.9% Quantum Gate Fidelity",
-    "genre": "ALL",
-    "timestamp": "2026-11-29T16:47:01.930019"
-  },
-  {
-    "title": "Autonomous Submersibles Map Uncharted Hydrothermal Vents at 4,000m Depth",
-    "genre": "ALL",
-    "timestamp": "2026-11-29T16:47:02.272599"
-  },
-  {
-    "title": "The Shokz OpenRun Pro 2 are nearly $60 off ahead of Cyber Monday",
-    "genre": "ALL",
-    "timestamp": "2026-11-29T16:47:03.200327"
-  },
-  {
     "title": "How to Keep Your Security Picture Current When Attackers Move at AI Speed",
     "genre": "ALL",
     "timestamp": "2026-11-29T21:29:36.954326"
@@ -398,5 +298,55 @@
     "title": "'Rings of Power' Director Reveals Why He Changed The One Ring's Origin Story",
     "genre": "ALL",
     "timestamp": "2026-12-01T07:27:19.072773"
+  },
+  {
+    "title": "Las Vegas fraudster gets 12 years in prison for $24 million fake AI crypto mining scheme",
+    "genre": "ALL",
+    "timestamp": "2026-12-01T20:30:19.861403"
+  },
+  {
+    "title": "Lockheed Martin Ventures Invests in Proteus Space to Advance AI Enabled Autonomous Engineering",
+    "genre": "ALL",
+    "timestamp": "2026-12-01T20:30:20.254955"
+  },
+  {
+    "title": "Google and Anthropic AI Found an 18-Year-Old UEFI Flaw That Can Bypass Secure Boot",
+    "genre": "ALL",
+    "timestamp": "2026-12-01T20:30:20.986031"
+  },
+  {
+    "title": "What if AI breaks Bitcoin\u2019s SHA-256? Satoshi had a plan",
+    "genre": "ALL",
+    "timestamp": "2026-12-01T20:30:21.412411"
+  },
+  {
+    "title": "Docker Sandboxes Flaw Lets Malicious AI Agent Kit Updates Steal Developers' API Keys",
+    "genre": "ALL",
+    "timestamp": "2026-12-01T20:30:22.140943"
+  },
+  {
+    "title": "Ethereum researcher says Anthropic's AI finding vindicates Bitcoin's bet on hashes",
+    "genre": "ALL",
+    "timestamp": "2026-12-01T20:30:22.860620"
+  },
+  {
+    "title": "Nvidia CEO faces closed-door congressional panel over China security concerns",
+    "genre": "ALL",
+    "timestamp": "2026-12-01T20:30:23.307907"
+  },
+  {
+    "title": "Judge backs six-week deadline to return crypto from Binance hack",
+    "genre": "ALL",
+    "timestamp": "2026-12-01T20:30:23.723613"
+  },
+  {
+    "title": "One Unprotected AI Endpoint Can Drain Your Startup's API Budget Overnight",
+    "genre": "ALL",
+    "timestamp": "2026-12-01T20:30:24.461251"
+  },
+  {
+    "title": "What buyers see on a phone: a study of 2,593 company websites from space-industry exhibitor and member lists",
+    "genre": "ALL",
+    "timestamp": "2026-12-01T20:30:24.864914"
   }
 ]
