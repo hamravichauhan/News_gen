@@ -1,105 +1,5 @@
 [
   {
-    "title": "Anthropic tests 14-day \u2018speed limit\u2019 on AI models building successors",
-    "genre": "ALL",
-    "timestamp": "2026-12-01T04:19:07.345812"
-  },
-  {
-    "title": "Claude AI Finds Quantum Attack on ML-KEM and ML-DSA Math, but It Is Far From Practical",
-    "genre": "ALL",
-    "timestamp": "2026-12-01T04:19:07.736391"
-  },
-  {
-    "title": "Why Are AI-Generated Elvis Pompadours All Over Twitter? The 'Elvis Hairspray Bimbofication' And 'Pompadour Fetish' Memes Explained",
-    "genre": "ALL",
-    "timestamp": "2026-12-01T04:19:08.129776"
-  },
-  {
-    "title": "Anthropic's AI finds new way to attack encryption but poses no 'real-world' consequences",
-    "genre": "ALL",
-    "timestamp": "2026-12-01T04:19:08.513098"
-  },
-  {
-    "title": "Mercado Bitcoin restores more trading services after $49M hack",
-    "genre": "ALL",
-    "timestamp": "2026-12-01T04:19:08.777408"
-  },
-  {
-    "title": "OSSIE: From In-House Technology to Orbital Operations. UARX Space Validates Ten In-House Technologies on Its Maiden Flight",
-    "genre": "ALL",
-    "timestamp": "2026-12-01T04:19:09.027777"
-  },
-  {
-    "title": "Simera Sense, Spacemanic, Zaitra and World from Space Join Forces on an End-to-End Dual-Use Mission Solution",
-    "genre": "ALL",
-    "timestamp": "2026-12-01T04:19:09.287671"
-  },
-  {
-    "title": "Flexell Space and ALATYR Sign MoU to Explore Solar Power Solutions for Orbital Data Centers",
-    "genre": "ALL",
-    "timestamp": "2026-12-01T04:19:09.516222"
-  },
-  {
-    "title": "All Points Logistics Announces Partnership with Expeditors for Space Prep Logistics Center at Kennedy Space Center",
-    "genre": "ALL",
-    "timestamp": "2026-12-01T04:19:09.893576"
-  },
-  {
-    "title": "Cosmos Hub validators halt blockchain to patch security flaw",
-    "genre": "ALL",
-    "timestamp": "2026-12-01T04:19:10.149592"
-  },
-  {
-    "title": "NeuralGarage Raises $3 Mn To Take Its AI Video Models To Global Studios",
-    "genre": "ALL",
-    "timestamp": "2026-12-01T07:27:15.709344"
-  },
-  {
-    "title": "Hackers Breach Canada's Military Export Permit System in Suspected AI-Assisted Attack",
-    "genre": "ALL",
-    "timestamp": "2026-12-01T07:27:16.205238"
-  },
-  {
-    "title": "Google to Let Users Stop AI Training on Their Data Without Losing Search History",
-    "genre": "ALL",
-    "timestamp": "2026-12-01T07:27:16.691812"
-  },
-  {
-    "title": "Anthropic, OpenAI Propose Guardrails To Preserve Human Control Over AI",
-    "genre": "ALL",
-    "timestamp": "2026-12-01T07:27:17.072548"
-  },
-  {
-    "title": "Crypto exchanges hold $13.9B in Bitcoin outside of cold storage: CryptoQuant",
-    "genre": "ALL",
-    "timestamp": "2026-12-01T07:27:17.393947"
-  },
-  {
-    "title": "The \u2018bare-knuckled\u2019 future of life in space with Tim Marshall",
-    "genre": "ALL",
-    "timestamp": "2026-12-01T07:27:17.680462"
-  },
-  {
-    "title": "Anthropic plans announcement on post-quantum encryption security: Reuters",
-    "genre": "ALL",
-    "timestamp": "2026-12-01T07:27:17.998435"
-  },
-  {
-    "title": "Apple launches its first (RED) products in three years",
-    "genre": "ALL",
-    "timestamp": "2026-12-01T07:27:18.267627"
-  },
-  {
-    "title": "Hackers Exploit Rejetto HFS to Target Check Point Servers as CISA Flags Two Flaws",
-    "genre": "ALL",
-    "timestamp": "2026-12-01T07:27:18.738901"
-  },
-  {
-    "title": "'Rings of Power' Director Reveals Why He Changed The One Ring's Origin Story",
-    "genre": "ALL",
-    "timestamp": "2026-12-01T07:27:19.072773"
-  },
-  {
     "title": "Las Vegas fraudster gets 12 years in prison for $24 million fake AI crypto mining scheme",
     "genre": "ALL",
     "timestamp": "2026-12-01T20:30:19.861403"
@@ -348,5 +248,55 @@
     "title": "South Korean parliament passes bill delaying crypto tax until 2029",
     "genre": "ALL",
     "timestamp": "2026-12-03T01:41:27.804607"
+  },
+  {
+    "title": "Eternal And Jio\u2019s Enterprise AI Bets, VC Exits In 2026 & More",
+    "genre": "ALL",
+    "timestamp": "2026-12-03T09:54:45.437659"
+  },
+  {
+    "title": "Japan's Next Technology has sold 1,300 bitcoin in eight days to pay for AI work",
+    "genre": "ALL",
+    "timestamp": "2026-12-03T09:54:46.075282"
+  },
+  {
+    "title": "Autonomous AI Hacker Targets Perplexity, Reportedly Breaches Two Other Companies",
+    "genre": "ALL",
+    "timestamp": "2026-12-03T09:54:46.746820"
+  },
+  {
+    "title": "NSA Urges Immediate Post-Quantum Migration After Undisclosed AI Cryptography Discoveries",
+    "genre": "ALL",
+    "timestamp": "2026-12-03T09:54:47.427992"
+  },
+  {
+    "title": "The U.S. just issued a quantum security warning that could put bitcoin\u2019s math to the test",
+    "genre": "ALL",
+    "timestamp": "2026-12-03T09:54:48.083669"
+  },
+  {
+    "title": "Four 'Satoshi-era' wallets move 50 BTC each after NSA quantum alert",
+    "genre": "ALL",
+    "timestamp": "2026-12-03T09:54:48.723275"
+  },
+  {
+    "title": "Bitcoin breaks below $56K after NSA urges quantum security upgrade",
+    "genre": "ALL",
+    "timestamp": "2026-12-03T09:54:49.142189"
+  },
+  {
+    "title": "Google Meet&#8217;s new &#8216;Capturing&#8217; badge shows a call is being recorded",
+    "genre": "ALL",
+    "timestamp": "2026-12-03T09:54:49.790606"
+  },
+  {
+    "title": "Google says its new Gemini 4 voice model is faster \u2014 and can speak before you do",
+    "genre": "ALL",
+    "timestamp": "2026-12-03T09:54:50.184400"
+  },
+  {
+    "title": "Crypto prime broker FalconX weighs capital raise ahead of potential U.S. listing",
+    "genre": "ALL",
+    "timestamp": "2026-12-03T09:54:50.840900"
   }
 ]
