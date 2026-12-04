@@ -1,55 +1,5 @@
 [
   {
-    "title": "Las Vegas fraudster gets 12 years in prison for $24 million fake AI crypto mining scheme",
-    "genre": "ALL",
-    "timestamp": "2026-12-01T20:30:19.861403"
-  },
-  {
-    "title": "Lockheed Martin Ventures Invests in Proteus Space to Advance AI Enabled Autonomous Engineering",
-    "genre": "ALL",
-    "timestamp": "2026-12-01T20:30:20.254955"
-  },
-  {
-    "title": "Google and Anthropic AI Found an 18-Year-Old UEFI Flaw That Can Bypass Secure Boot",
-    "genre": "ALL",
-    "timestamp": "2026-12-01T20:30:20.986031"
-  },
-  {
-    "title": "What if AI breaks Bitcoin\u2019s SHA-256? Satoshi had a plan",
-    "genre": "ALL",
-    "timestamp": "2026-12-01T20:30:21.412411"
-  },
-  {
-    "title": "Docker Sandboxes Flaw Lets Malicious AI Agent Kit Updates Steal Developers' API Keys",
-    "genre": "ALL",
-    "timestamp": "2026-12-01T20:30:22.140943"
-  },
-  {
-    "title": "Ethereum researcher says Anthropic's AI finding vindicates Bitcoin's bet on hashes",
-    "genre": "ALL",
-    "timestamp": "2026-12-01T20:30:22.860620"
-  },
-  {
-    "title": "Nvidia CEO faces closed-door congressional panel over China security concerns",
-    "genre": "ALL",
-    "timestamp": "2026-12-01T20:30:23.307907"
-  },
-  {
-    "title": "Judge backs six-week deadline to return crypto from Binance hack",
-    "genre": "ALL",
-    "timestamp": "2026-12-01T20:30:23.723613"
-  },
-  {
-    "title": "One Unprotected AI Endpoint Can Drain Your Startup's API Budget Overnight",
-    "genre": "ALL",
-    "timestamp": "2026-12-01T20:30:24.461251"
-  },
-  {
-    "title": "What buyers see on a phone: a study of 2,593 company websites from space-industry exhibitor and member lists",
-    "genre": "ALL",
-    "timestamp": "2026-12-01T20:30:24.864914"
-  },
-  {
     "title": "Metas Muse Charm AI wearable launches for $299. Can it succeed where others failed?",
     "genre": "ALL",
     "timestamp": "2026-12-02T05:30:02.069598"
@@ -398,5 +348,55 @@
     "title": "Apple launches its first (RED) products in three years",
     "genre": "ALL",
     "timestamp": "2026-12-03T18:34:20.469187"
+  },
+  {
+    "title": "Crypto stocks plunge as cybersecurity shares rally on AI security fears",
+    "genre": "ALL",
+    "timestamp": "2026-12-04T03:57:03.231585"
+  },
+  {
+    "title": "The Year AI Rewrote India\u2019s Microdrama Script",
+    "genre": "ALL",
+    "timestamp": "2026-12-04T03:57:03.624128"
+  },
+  {
+    "title": "ThreatsDay: AI Attacks Hit 100+ Firms, GPU Root Exploit, Hackers Hack Hackers + 17 More Stories",
+    "genre": "ALL",
+    "timestamp": "2026-12-04T03:57:04.282445"
+  },
+  {
+    "title": "Rumors of the encryption AI apocalypse keep coming",
+    "genre": "ALL",
+    "timestamp": "2026-12-04T03:57:04.714318"
+  },
+  {
+    "title": "Quantum Crisis: Why Are Big Tech Giants Panicking Over Encryption?",
+    "genre": "ALL",
+    "timestamp": "2026-12-04T03:57:05.090267"
+  },
+  {
+    "title": "When Sarvam Became The Poster Child Of Sovereign AI",
+    "genre": "ALL",
+    "timestamp": "2026-12-04T03:57:05.486550"
+  },
+  {
+    "title": "Metaplanet expands to US and plunges 15%, Nvidia\u2019s Chinese chips: Asia Express",
+    "genre": "ALL",
+    "timestamp": "2026-12-04T03:57:05.913118"
+  },
+  {
+    "title": "STRK jumps over 40% as Starknet unveils quantum-resistant L1 plans, adds Nikita Bier",
+    "genre": "ALL",
+    "timestamp": "2026-12-04T03:57:06.345180"
+  },
+  {
+    "title": "Ukraine\u2019s robot missions and Russian war casualties both reach record highs",
+    "genre": "ALL",
+    "timestamp": "2026-12-04T03:57:06.714935"
+  },
+  {
+    "title": "Coinbase declares \u2018Code Red\u2019 as quantum fears could reshape crypto investing",
+    "genre": "ALL",
+    "timestamp": "2026-12-04T03:57:07.100290"
   }
 ]
