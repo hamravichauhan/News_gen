@@ -1,55 +1,5 @@
 [
   {
-    "title": "Google tapped the studio behind Monument Valley for its new AI game-making tool",
-    "genre": "ALL",
-    "timestamp": "2026-12-03T18:34:17.284782"
-  },
-  {
-    "title": "My AI shopping agent failed me on Black Friday",
-    "genre": "ALL",
-    "timestamp": "2026-12-03T18:34:17.607401"
-  },
-  {
-    "title": "LinkedIn still has a ton of AI posts",
-    "genre": "ALL",
-    "timestamp": "2026-12-03T18:34:17.927245"
-  },
-  {
-    "title": "Amazon bans AI toys that taught kids about bondage and finding knives",
-    "genre": "ALL",
-    "timestamp": "2026-12-03T18:34:18.245895"
-  },
-  {
-    "title": "The threats to space and the space industry in 2027",
-    "genre": "ALL",
-    "timestamp": "2026-12-03T18:34:18.532999"
-  },
-  {
-    "title": "Fake MCP Servers on GitHub Target Claude and Cursor Users with Crypto-Stealing Malware",
-    "genre": "ALL",
-    "timestamp": "2026-12-03T18:34:19.081420"
-  },
-  {
-    "title": "Cimarron Selects AdaCore\u2019s SPARK Pro for AURORA Resilient Space Middleware",
-    "genre": "ALL",
-    "timestamp": "2026-12-03T18:34:19.369218"
-  },
-  {
-    "title": "OSSIE: From In-House Technology to Orbital Operations. UARX Space Validates Ten In-House Technologies on Its Maiden Flight",
-    "genre": "ALL",
-    "timestamp": "2026-12-03T18:34:19.676347"
-  },
-  {
-    "title": "Crypto for Advisors: Crypto markets priced Anthropic before Wall Street did",
-    "genre": "ALL",
-    "timestamp": "2026-12-03T18:34:20.198676"
-  },
-  {
-    "title": "Apple launches its first (RED) products in three years",
-    "genre": "ALL",
-    "timestamp": "2026-12-03T18:34:20.469187"
-  },
-  {
     "title": "Crypto stocks plunge as cybersecurity shares rally on AI security fears",
     "genre": "ALL",
     "timestamp": "2026-12-04T03:57:03.231585"
@@ -348,5 +298,55 @@
     "title": "AMD gives Ryzen 8000 lineup a second run with 7 new variants",
     "genre": "ALL",
     "timestamp": "2026-12-05T16:52:35.065302"
+  },
+  {
+    "title": "FBI Warns Hackers Are Using Autonomous AI to Attack Government and Critical Infrastructure",
+    "genre": "ALL",
+    "timestamp": "2026-12-05T21:38:01.376526"
+  },
+  {
+    "title": "OpenAI and Anthropic Confirm Internet Cryptography Weaknesses Found During AI Model Testing",
+    "genre": "ALL",
+    "timestamp": "2026-12-05T21:38:01.740345"
+  },
+  {
+    "title": "The State of Cybersecurity in the Age of AI",
+    "genre": "ALL",
+    "timestamp": "2026-12-05T21:38:02.091038"
+  },
+  {
+    "title": "Fortnite Infinite Kicks Off New Era With Major Gameplay Changes in Launch Trailer",
+    "genre": "ALL",
+    "timestamp": "2026-12-05T21:38:02.335910"
+  },
+  {
+    "title": "I Wanted to Build Something Using AI... So I Made a Ninja Game That Learns From You",
+    "genre": "ALL",
+    "timestamp": "2026-12-05T21:38:02.679522"
+  },
+  {
+    "title": "Keep Concurrent AI Requests Separate in NestJS with AsyncLocalStorage",
+    "genre": "ALL",
+    "timestamp": "2026-12-05T21:38:03.026773"
+  },
+  {
+    "title": "Monuments of India, Part 5: 24 Courts and Colleges, an Anatomy View and Camera Angles for Every Monument",
+    "genre": "ALL",
+    "timestamp": "2026-12-05T21:38:03.377212"
+  },
+  {
+    "title": "OpenAI and Anthropic found \u2018weaknesses\u2019 in internet cryptography",
+    "genre": "ALL",
+    "timestamp": "2026-12-05T21:38:03.640756"
+  },
+  {
+    "title": "Fortnite Infinite Everything Announced: Out of Time Reveals, New Map, Patch Notes, and More",
+    "genre": "ALL",
+    "timestamp": "2026-12-05T21:38:03.890020"
+  },
+  {
+    "title": "Tyvak International Completes LIDE Mission Following Successful 5G Demonstrations in Orbit",
+    "genre": "ALL",
+    "timestamp": "2026-12-05T21:38:04.097738"
   }
 ]
