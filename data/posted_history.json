@@ -1,55 +1,5 @@
 [
   {
-    "title": "Tidal is getting rid of 29 million AI songs nobody asked for",
-    "genre": "ALL",
-    "timestamp": "2026-12-07T21:29:44.462235"
-  },
-  {
-    "title": "AI-Assisted Hacker Breaches Apereo CAS Servers, Steals About 9,000 MFA Secrets",
-    "genre": "ALL",
-    "timestamp": "2026-12-07T21:29:44.839301"
-  },
-  {
-    "title": "\u26a1 Recap: Exchange 0-Day, iPhone Exploit Kits, AI-Powered Attacks, Fake MCP Servers and More",
-    "genre": "ALL",
-    "timestamp": "2026-12-07T21:29:45.230742"
-  },
-  {
-    "title": "The new Apple Watch Series 12 is back on sale at its record-low Black Friday price of $299 \u2014\u00a0save $100",
-    "genre": "ALL",
-    "timestamp": "2026-12-07T21:29:45.488421"
-  },
-  {
-    "title": "Nvidia, Microsoft, and OpenAI team up to connect AI agents",
-    "genre": "ALL",
-    "timestamp": "2026-12-07T21:29:45.718422"
-  },
-  {
-    "title": "The Detection Gap AI-driven Attackers Are Exploiting\u2014And How to Close It",
-    "genre": "ALL",
-    "timestamp": "2026-12-07T21:29:46.092403"
-  },
-  {
-    "title": "Marvel Boss Kevin Feige Says AI Wasn't Used in Avengers: Doomsday, But It Could Be Used in the Future",
-    "genre": "ALL",
-    "timestamp": "2026-12-07T21:29:46.301090"
-  },
-  {
-    "title": "Tim Sweeney Says Epic Is 'All in on AI' as Accusations Over Its Use in Fortnite Intensify",
-    "genre": "ALL",
-    "timestamp": "2026-12-07T21:29:46.527948"
-  },
-  {
-    "title": "What YouTubes new AI music rules mean for artists and listeners",
-    "genre": "ALL",
-    "timestamp": "2026-12-07T21:29:46.978939"
-  },
-  {
-    "title": "Epic Games CEO Gets Major Backlash For Saying Company Is 'All In' On AI Amidst AI 'Fortnite' Controversy",
-    "genre": "ALL",
-    "timestamp": "2026-12-07T21:29:47.362701"
-  },
-  {
     "title": "Amid Starlink Launch Delay, US Regulator Flags India\u2019s Satcom Barriers",
     "genre": "ALL",
     "timestamp": "2026-12-08T03:15:31.242286"
@@ -398,5 +348,55 @@
     "title": "Rivian unveils the D2, a purpose-built robotaxi bound for Uber\u2019s network",
     "genre": "ALL",
     "timestamp": "2026-12-09T15:59:28.819466"
+  },
+  {
+    "title": "Matthew Prince\u2019s security warning has turned X into crypto vs. Cloudflare",
+    "genre": "ALL",
+    "timestamp": "2026-12-09T23:10:02.584257"
+  },
+  {
+    "title": "Path of Exile 2 Gets Massive Class Nerfs Ahead of Launch and the Community Is Celebrating",
+    "genre": "ALL",
+    "timestamp": "2026-12-09T23:10:02.894854"
+  },
+  {
+    "title": "Microsofts warning about secret AI language neuralese is less scary than it sounds",
+    "genre": "ALL",
+    "timestamp": "2026-12-09T23:10:03.225835"
+  },
+  {
+    "title": "What Actually Determines AI Agent Runtime",
+    "genre": "ALL",
+    "timestamp": "2026-12-09T23:10:03.743870"
+  },
+  {
+    "title": "Google will spin up quantum computer at MIT in 2028",
+    "genre": "ALL",
+    "timestamp": "2026-12-09T23:10:04.039422"
+  },
+  {
+    "title": "iOS 27.3 leak reveals ChatGPT, Claude could be coming to Apple HomeView soon",
+    "genre": "ALL",
+    "timestamp": "2026-12-09T23:10:04.360916"
+  },
+  {
+    "title": "Finding the gaps in space situational awareness",
+    "genre": "ALL",
+    "timestamp": "2026-12-09T23:10:04.638277"
+  },
+  {
+    "title": "NASA\u2019s Chandra Confirms Record-Breaking Black Hole Pair",
+    "genre": "ALL",
+    "timestamp": "2026-12-09T23:10:04.952905"
+  },
+  {
+    "title": "Texas A&M University Opens Space Institute Near NASA Johnson",
+    "genre": "ALL",
+    "timestamp": "2026-12-09T23:10:05.265648"
+  },
+  {
+    "title": "A Colorful View from the International Space Station",
+    "genre": "ALL",
+    "timestamp": "2026-12-09T23:10:05.609635"
   }
 ]
