@@ -1,55 +1,5 @@
 [
   {
-    "title": "Microsoft Patches Record 1,329 Security Flaws as Hackers Actively Exploit Two of Them",
-    "genre": "ALL",
-    "timestamp": "2026-12-09T15:59:25.611991"
-  },
-  {
-    "title": "India Should Focus On AI Applications, Not Frontier Models: MakeMyTrip\u2019s Deep Kalra",
-    "genre": "ALL",
-    "timestamp": "2026-12-09T15:59:26.059763"
-  },
-  {
-    "title": "The Top 5 Predictions for AI Penetration Testing in 2027",
-    "genre": "ALL",
-    "timestamp": "2026-12-09T15:59:26.558947"
-  },
-  {
-    "title": "Curium Raises $9 Mn To Aid Brands Improve Their Visibility On AI Platforms",
-    "genre": "ALL",
-    "timestamp": "2026-12-09T15:59:26.868443"
-  },
-  {
-    "title": "Google is rolling out its Gemini AI agent for work",
-    "genre": "ALL",
-    "timestamp": "2026-12-09T15:59:27.170575"
-  },
-  {
-    "title": "Magic: The Gathering is officially getting a Star Wars crossover: Watch epic launch video of multi-year collab",
-    "genre": "ALL",
-    "timestamp": "2026-12-09T15:59:27.522358"
-  },
-  {
-    "title": "Cloned Voices, Lost Royalties: Artists Seek More From YouTube\u2019s AI Crackdown",
-    "genre": "ALL",
-    "timestamp": "2026-12-09T15:59:27.859812"
-  },
-  {
-    "title": "AI anxiety and housing costs push young US adults toward speculation",
-    "genre": "ALL",
-    "timestamp": "2026-12-09T15:59:28.161019"
-  },
-  {
-    "title": "Hyperliquid weekly fees hit record $39M as HYPE price falls",
-    "genre": "ALL",
-    "timestamp": "2026-12-09T15:59:28.467449"
-  },
-  {
-    "title": "Rivian unveils the D2, a purpose-built robotaxi bound for Uber\u2019s network",
-    "genre": "ALL",
-    "timestamp": "2026-12-09T15:59:28.819466"
-  },
-  {
     "title": "Matthew Prince\u2019s security warning has turned X into crypto vs. Cloudflare",
     "genre": "ALL",
     "timestamp": "2026-12-09T23:10:02.584257"
@@ -398,5 +348,55 @@
     "title": "APOD: 2026 December 11 \u2013 Galaxies in the Furnace",
     "genre": "ALL",
     "timestamp": "2026-12-11T08:17:57.211787"
+  },
+  {
+    "title": "Inside Pentera Apps: How an AI Agent Reasons Through an Attack",
+    "genre": "ALL",
+    "timestamp": "2026-12-11T19:04:00.312794"
+  },
+  {
+    "title": "GitLab Quietly Shipped Hidden Instructions for AI Agents, Pointing Them to a File It Controls",
+    "genre": "ALL",
+    "timestamp": "2026-12-11T19:04:00.809805"
+  },
+  {
+    "title": "[Update] Travelstack Tech Shares End Debut Session 3.9% Below IPO Price On BSE",
+    "genre": "ALL",
+    "timestamp": "2026-12-11T19:04:01.153277"
+  },
+  {
+    "title": "Bitcoin eyes $45K as oil tumbles, tech stocks rebound",
+    "genre": "ALL",
+    "timestamp": "2026-12-11T19:04:01.468827"
+  },
+  {
+    "title": "Robinhood event contracts increase 117% as crypto trading volume nearly halves",
+    "genre": "ALL",
+    "timestamp": "2026-12-11T19:04:01.801329"
+  },
+  {
+    "title": "OpenAI says GPT-6.3 Astra now natively understands video and audio",
+    "genre": "ALL",
+    "timestamp": "2026-12-11T19:04:02.138985"
+  },
+  {
+    "title": "Netflix is reportedly paying up to $4 billion to stream the next two World Cups",
+    "genre": "ALL",
+    "timestamp": "2026-12-11T19:04:03.097477"
+  },
+  {
+    "title": "December\u2019s New-Age Tech IPO Rush Tests Investor Appetite",
+    "genre": "ALL",
+    "timestamp": "2026-12-11T19:04:03.477043"
+  },
+  {
+    "title": "Blockchain.com among first crypto exchanges registered by Nigerian SEC",
+    "genre": "ALL",
+    "timestamp": "2026-12-11T19:04:03.800098"
+  },
+  {
+    "title": "Hackers Exploit Critical Vite Flaw to Deploy Havoc via Shellcode Hidden in Battery Chemistry Data",
+    "genre": "ALL",
+    "timestamp": "2026-12-11T19:04:04.299262"
   }
 ]
