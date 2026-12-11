@@ -1,55 +1,5 @@
 [
   {
-    "title": "Lockheed Martin Ventures Invests in Proteus Space to Advance AI Enabled Autonomous Engineering",
-    "genre": "ALL",
-    "timestamp": "2026-12-09T02:14:16.288974"
-  },
-  {
-    "title": "Anthropic restricts frontier AI models from code-breaking research",
-    "genre": "ALL",
-    "timestamp": "2026-12-09T02:14:16.607401"
-  },
-  {
-    "title": "SEC proposes broker-dealer overhaul to bring crypto, securities under one roof",
-    "genre": "ALL",
-    "timestamp": "2026-12-09T02:14:16.920729"
-  },
-  {
-    "title": "DOJ links Megaspeed to alleged Nvidia chip smuggling",
-    "genre": "ALL",
-    "timestamp": "2026-12-09T02:14:17.667188"
-  },
-  {
-    "title": "WhatsApp Rolls Out On-Device Scam Detection With End-to-End Encryption Preserved",
-    "genre": "ALL",
-    "timestamp": "2026-12-09T02:14:18.193449"
-  },
-  {
-    "title": "NASA\u2019s IMAP Reveals New Structures at Solar System\u2019s Edge",
-    "genre": "ALL",
-    "timestamp": "2026-12-09T02:14:18.496872"
-  },
-  {
-    "title": "Batman: Arkham Shadow, Iron Man VR Developer Camouflaj Returns After Splitting from Meta",
-    "genre": "ALL",
-    "timestamp": "2026-12-09T02:14:18.823692"
-  },
-  {
-    "title": "Excerpts of school shooters conversations with ChatGPT released",
-    "genre": "ALL",
-    "timestamp": "2026-12-09T02:14:19.140380"
-  },
-  {
-    "title": "Autonomous Submersibles Map Uncharted Hydrothermal Vents at 4,000m Depth",
-    "genre": "ALL",
-    "timestamp": "2026-12-09T02:14:19.462279"
-  },
-  {
-    "title": "Skydance&#8217;s co-CEO thinks it could be as big as YouTube",
-    "genre": "ALL",
-    "timestamp": "2026-12-09T02:14:19.928062"
-  },
-  {
     "title": "Microsoft Patches Record 1,329 Security Flaws as Hackers Actively Exploit Two of Them",
     "genre": "ALL",
     "timestamp": "2026-12-09T15:59:25.611991"
@@ -348,5 +298,55 @@
     "title": "Coinbase sets January deadline for Bitcoin quantum security upgrades",
     "genre": "ALL",
     "timestamp": "2026-12-11T01:13:21.858801"
+  },
+  {
+    "title": "Wealthtech Startup ZFunds Raises \u20b950 Cr To Scale AI Tools, Add Insurance",
+    "genre": "ALL",
+    "timestamp": "2026-12-11T06:51:25.809448"
+  },
+  {
+    "title": "Anthropic warns it may be unable to stop AI from deploying itself",
+    "genre": "ALL",
+    "timestamp": "2026-12-11T06:51:26.074154"
+  },
+  {
+    "title": "Secret Level Season 2 Trailer Reveals Episodes Based on Halo, Warcraft, Slay the Spire, and Many More",
+    "genre": "ALL",
+    "timestamp": "2026-12-11T06:51:26.332683"
+  },
+  {
+    "title": "Craft Prospect builds the foundations of Smart, Secure, Space",
+    "genre": "ALL",
+    "timestamp": "2026-12-11T06:51:26.564211"
+  },
+  {
+    "title": "NASA\u2019s Space Station Research Advances Future Moon, Mars Infrastructure",
+    "genre": "ALL",
+    "timestamp": "2026-12-11T06:51:26.719779"
+  },
+  {
+    "title": "Here\u2019s what happened in crypto today",
+    "genre": "ALL",
+    "timestamp": "2026-12-11T06:51:27.009467"
+  },
+  {
+    "title": "US regulators push ahead with crypto rules before Democrats take control",
+    "genre": "ALL",
+    "timestamp": "2026-12-11T06:51:27.277488"
+  },
+  {
+    "title": "Exclusive: Nakwon: Last Paradise Executive Producer Reveals More About the PvPvE Extraction Survival Game, Its Beta, and Release Window",
+    "genre": "ALL",
+    "timestamp": "2026-12-11T06:51:27.525573"
+  },
+  {
+    "title": "Superconducting Qubits Reach 99.9% Quantum Gate Fidelity",
+    "genre": "ALL",
+    "timestamp": "2026-12-11T06:51:27.776520"
+  },
+  {
+    "title": "Fallout season 3 streams in the summer",
+    "genre": "ALL",
+    "timestamp": "2026-12-11T06:51:28.064553"
   }
 ]
