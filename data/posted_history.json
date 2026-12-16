@@ -1,55 +1,5 @@
 [
   {
-    "title": "\u26a1 Recap: Microsoft IIS 0-Day, iPhone Spyware, Crypto Wallet Implants, Fake AI Tools and More",
-    "genre": "ALL",
-    "timestamp": "2026-12-14T18:37:59.511554"
-  },
-  {
-    "title": "Bitwise lines up 10 crypto ETPs for Italy\u2019s retail market",
-    "genre": "ALL",
-    "timestamp": "2026-12-14T18:37:59.833324"
-  },
-  {
-    "title": "Apple\u2019s iOS 27.3 update expands Siri AI",
-    "genre": "ALL",
-    "timestamp": "2026-12-14T18:38:00.262793"
-  },
-  {
-    "title": "NVIDIA To Pick Up 14% Stake In L&T\u2019s AI Infra Arm For \u20b9219 Cr",
-    "genre": "ALL",
-    "timestamp": "2026-12-14T18:38:00.584410"
-  },
-  {
-    "title": "Apple CEO John Ternus says he uses AI \u2018many times a day,\u2019 and not just Siri",
-    "genre": "ALL",
-    "timestamp": "2026-12-14T18:38:01.069093"
-  },
-  {
-    "title": "Gemini AI is getting a Muse-like agentic makeover",
-    "genre": "ALL",
-    "timestamp": "2026-12-14T18:38:01.373745"
-  },
-  {
-    "title": "Publishers say Meta planned book-scanning operation to train AI on millions of titles",
-    "genre": "ALL",
-    "timestamp": "2026-12-14T18:38:01.691946"
-  },
-  {
-    "title": "PayU India Makes Up 71% Of Prosus\u2019 $5.1 Bn Unlisted India Portfolio",
-    "genre": "ALL",
-    "timestamp": "2026-12-14T18:38:01.992755"
-  },
-  {
-    "title": "Vitalik Buterin floats 2-day window to cancel crypto transfers",
-    "genre": "ALL",
-    "timestamp": "2026-12-14T18:38:02.304251"
-  },
-  {
-    "title": "Google will spin up quantum computer at MIT in 2028",
-    "genre": "ALL",
-    "timestamp": "2026-12-14T18:38:02.597283"
-  },
-  {
     "title": "Epic Games COO Says Making a Game Like GTA 6 Is 'Not Out of Reach' for AI",
     "genre": "ALL",
     "timestamp": "2026-12-15T04:37:11.446485"
@@ -448,5 +398,55 @@
     "title": "Avengers: Doomsday Toy Leak Ties Back to This Infamous Doctor Doom Story",
     "genre": "ALL",
     "timestamp": "2026-12-16T13:59:23.361336"
+  },
+  {
+    "title": "Seagate Space and LEAP Partner to Expand Offshore Launch Capabilities",
+    "genre": "ALL",
+    "timestamp": "2026-12-16T18:41:59.534702"
+  },
+  {
+    "title": "You can talk to Muse on Meta\u2019s AI smart glasses now",
+    "genre": "ALL",
+    "timestamp": "2026-12-16T18:41:59.813975"
+  },
+  {
+    "title": "Google scraps plan to force schools to allow AI summaries to use search",
+    "genre": "ALL",
+    "timestamp": "2026-12-16T18:42:00.041459"
+  },
+  {
+    "title": "OpenAI thinks AI agents need to get simpler",
+    "genre": "ALL",
+    "timestamp": "2026-12-16T18:42:00.258695"
+  },
+  {
+    "title": "Photoshop and Lightroom will let you disable generative AI",
+    "genre": "ALL",
+    "timestamp": "2026-12-16T18:42:00.485585"
+  },
+  {
+    "title": "Exodus Dev Says Demo Feedback Will 'Inform Our Work' in the Final Months Before Launch",
+    "genre": "ALL",
+    "timestamp": "2026-12-16T18:42:00.712169"
+  },
+  {
+    "title": "Germany Sends Security Alerts to Keenadu-Infected Android Devices Using the Backdoor Itself",
+    "genre": "ALL",
+    "timestamp": "2026-12-16T18:42:01.106293"
+  },
+  {
+    "title": "The Space Industry\u2019s Next Giant Leap Starts at Purdue",
+    "genre": "ALL",
+    "timestamp": "2026-12-16T18:42:01.496902"
+  },
+  {
+    "title": "Dutch Senate passes tax reform, keeps crypto subject to unrealized gains tax",
+    "genre": "ALL",
+    "timestamp": "2026-12-16T18:42:01.739135"
+  },
+  {
+    "title": "Even Apple can\u2019t make \u2018health age\u2019 a good idea",
+    "genre": "ALL",
+    "timestamp": "2026-12-16T18:42:01.969278"
   }
 ]
