@@ -173,8 +173,24 @@ def upload_carousel_via_meta_graph(
         logger.error(f"Exception creating parent carousel: {e}")
         return None
 
-    # Step 3: Wait for Meta crawler processing
-    time.sleep(6)
+    # Step 3: Poll Meta container status until FINISHED (up to ~30s)
+    for attempt in range(10):
+        time.sleep(3)
+        try:
+            st = requests.get(
+                f"{GRAPH_API_BASE}/{carousel_container_id}",
+                params={"fields": "status_code,status", "access_token": token},
+                timeout=15,
+            ).json()
+            status_code = st.get("status_code")
+            logger.info(f"  [Status check {attempt + 1}/10] Container {carousel_container_id}: {status_code}")
+            if status_code == "FINISHED":
+                break
+            if status_code == "ERROR":
+                logger.error(f"Container processing error: {st}")
+                return None
+        except Exception as st_err:
+            logger.warning(f"  Status check warning: {st_err}")
 
     # Step 4: Publish carousel
     logger.info(f"Publishing carousel container {carousel_container_id}...")
@@ -189,7 +205,17 @@ def upload_carousel_via_meta_graph(
         ).json()
         post_id = pub_res.get("id")
         if post_id:
-            logger.info(f"🎉 Meta Graph API Publish SUCCESS! Post ID: {post_id}")
+            permalink = ""
+            try:
+                details = requests.get(
+                    f"{GRAPH_API_BASE}/{post_id}",
+                    params={"fields": "id,permalink", "access_token": token},
+                    timeout=15,
+                ).json()
+                permalink = details.get("permalink", "")
+            except Exception:
+                pass
+            logger.info(f"🎉 Meta Graph API Publish SUCCESS! Post ID: {post_id} | {permalink}")
             return post_id
         else:
             logger.error(f"Failed to publish carousel: {pub_res}")
@@ -223,6 +249,20 @@ def upload_carousel_and_update_bio(
         )
         if post_id:
             logger.info(f"🎉 Successfully published via official Meta Graph API: {post_id}")
+            try:
+                from telegram_bot import send_message
+                details = requests.get(
+                    f"{GRAPH_API_BASE}/{post_id}",
+                    params={"fields": "permalink", "access_token": meta_token},
+                    timeout=15,
+                ).json()
+                permalink = details.get("permalink", "")
+                link_line = f"\n🔗 {permalink}" if permalink else ""
+                send_message(
+                    f"✅ Published {min(len(image_urls), max_slides)}-slide [{genre or 'Daily'}] carousel live to Instagram @extrovertnerd!{link_line}"
+                )
+            except Exception as tg_err:
+                logger.warning(f"Could not send Telegram IG confirmation (non-fatal): {tg_err}")
             return True
         logger.warning("Meta Graph API dispatch failed. Attempting instagrapi fallback...")
 
