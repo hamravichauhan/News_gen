@@ -1,4 +1,5 @@
 import os
+import re
 import time
 import requests
 from dotenv import load_dotenv
@@ -9,6 +10,15 @@ load_dotenv(os.path.join(BASE_DIR, ".env"))
 
 TELEGRAM_BOT_TOKEN = os.getenv("TELEGRAM_BOT_TOKEN", "").strip()
 TELEGRAM_CHAT_ID = os.getenv("TELEGRAM_CHAT_ID", "").strip()
+
+
+def _redact_secrets(text: str) -> str:
+    """Masks any Telegram bot tokens or Meta tokens before logging."""
+    s = str(text)
+    if TELEGRAM_BOT_TOKEN:
+        s = s.replace(TELEGRAM_BOT_TOKEN, "[REDACTED_TG_TOKEN]")
+    s = re.sub(r"bot\d{8,12}:[A-Za-z0-9_-]{20,}", "bot[REDACTED]", s)
+    return s
 
 
 def send_message(text):
@@ -27,7 +37,7 @@ def send_message(text):
         res = requests.post(url, json=payload, timeout=15)
         return res.status_code == 200
     except Exception as e:
-        print(f"[-] Telegram message error: {e}")
+        print(f"[-] Telegram message error: {_redact_secrets(e)}")
         return False
 
 
@@ -91,12 +101,12 @@ def send_carousel_album(carousel_folder, caption_text="", return_urls: bool = Fa
                                         cdn_url = f"https://api.telegram.org/file/bot{TELEGRAM_BOT_TOKEN}/{file_path}"
                                         slide_urls.append(cdn_url)
                     except Exception as cdn_err:
-                        print(f"[-] Could not resolve Telegram CDN URL for {img_name}: {cdn_err}")
+                        print(f"[-] Could not resolve Telegram CDN URL for {img_name}: {_redact_secrets(cdn_err)}")
                 else:
-                    print(f"[-] Failed to upload {img_name}: {res.text}")
+                    print(f"[-] Failed to upload {img_name}: {_redact_secrets(res.text)}")
             time.sleep(0.5)  # Prevents Telegram API rate limiting
         except Exception as e:
-            print(f"[-] Error uploading {img_name}: {e}")
+            print(f"[-] Error uploading {img_name}: {_redact_secrets(e)}")
 
     print(f"✅ Delivered {success_count}/{len(images)} slides to Telegram ({len(slide_urls)} CDN URLs ready).")
     is_success = (success_count == len(images))

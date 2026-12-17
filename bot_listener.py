@@ -9,6 +9,7 @@ BASE_DIR = os.path.dirname(os.path.abspath(__file__))
 load_dotenv(os.path.join(BASE_DIR, ".env"))
 
 TOKEN = os.getenv("TELEGRAM_BOT_TOKEN", "").strip()
+ALLOWED_CHAT_ID = os.getenv("TELEGRAM_CHAT_ID", "").strip()
 BASE_URL = f"https://api.telegram.org/bot{TOKEN}"
 
 # Lock to prevent simultaneous overlapping runs
@@ -157,6 +158,9 @@ def poll_updates():
                 # 1. Text Commands (/start, /menu, /help)
                 if "message" in u and "text" in u["message"]:
                     chat_id = u["message"]["chat"]["id"]
+                    if ALLOWED_CHAT_ID and str(chat_id) != ALLOWED_CHAT_ID:
+                        print(f"[!] Blocked unauthorized chat access attempt from {chat_id}")
+                        continue
                     text = u["message"]["text"].strip().lower()
 
                     if text in ["/start", "/menu", "start", "menu", "hi", "news"]:
@@ -176,6 +180,9 @@ def poll_updates():
                     cq = u["callback_query"]
                     cq_id = cq["id"]
                     chat_id = cq["message"]["chat"]["id"]
+                    if ALLOWED_CHAT_ID and str(chat_id) != ALLOWED_CHAT_ID:
+                        print(f"[!] Blocked unauthorized callback from {chat_id}")
+                        continue
                     data = cq.get("data", "")
 
                     # Acknowledge button press immediately to dismiss loading wheel

@@ -4,6 +4,7 @@ Designed for both local execution and automated cloud runs via GitHub Actions.
 """
 
 import os
+import re
 import json
 import time
 import logging
@@ -17,6 +18,15 @@ logging.basicConfig(level=logging.INFO, format="%(asctime)s [%(levelname)s] %(me
 
 BASE_DIR = Path(__file__).resolve().parent
 SESSION_FILE = BASE_DIR / "ig_session.json"
+
+
+def _redact_secrets(msg: object) -> str:
+    """Redacts Telegram bot tokens and Meta access tokens from log output."""
+    s = str(msg)
+    s = re.sub(r"bot\d{8,12}:[A-Za-z0-9_-]{20,}", "bot[REDACTED]", s)
+    s = re.sub(r"access_token=[^&\s\"']+", "access_token=[REDACTED]", s)
+    s = re.sub(r"\bEAA[A-Za-z0-9]{20,}\b", "[REDACTED_META_TOKEN]", s)
+    return s
 
 try:
     from dotenv import load_dotenv
@@ -141,9 +151,9 @@ def upload_carousel_via_meta_graph(
                 child_ids.append(cid)
                 logger.info(f"  [{idx}/{len(urls)}] Slide container created: {cid}")
             else:
-                logger.error(f"  [-] Failed container for slide {idx}: {res}")
+                logger.error(f"  [-] Failed container for slide {idx}: {_redact_secrets(res)}")
         except Exception as e:
-            logger.error(f"  [-] Exception creating container for slide {idx}: {e}")
+            logger.error(f"  [-] Exception creating container for slide {idx}: {_redact_secrets(e)}")
         time.sleep(1)
 
     if len(child_ids) < len(urls):
@@ -166,11 +176,11 @@ def upload_carousel_via_meta_graph(
         ).json()
         carousel_container_id = parent_res.get("id")
         if not carousel_container_id:
-            logger.error(f"Failed to create parent carousel container: {parent_res}")
+            logger.error(f"Failed to create parent carousel container: {_redact_secrets(parent_res)}")
             return None
         logger.info(f"✅ Parent carousel container created: {carousel_container_id}")
     except Exception as e:
-        logger.error(f"Exception creating parent carousel: {e}")
+        logger.error(f"Exception creating parent carousel: {_redact_secrets(e)}")
         return None
 
     # Step 3: Poll Meta container status until FINISHED (up to ~30s)
@@ -187,10 +197,10 @@ def upload_carousel_via_meta_graph(
             if status_code == "FINISHED":
                 break
             if status_code == "ERROR":
-                logger.error(f"Container processing error: {st}")
+                logger.error(f"Container processing error: {_redact_secrets(st)}")
                 return None
         except Exception as st_err:
-            logger.warning(f"  Status check warning: {st_err}")
+            logger.warning(f"  Status check warning: {_redact_secrets(st_err)}")
 
     # Step 4: Publish carousel
     logger.info(f"Publishing carousel container {carousel_container_id}...")
@@ -218,10 +228,10 @@ def upload_carousel_via_meta_graph(
             logger.info(f"🎉 Meta Graph API Publish SUCCESS! Post ID: {post_id} | {permalink}")
             return post_id
         else:
-            logger.error(f"Failed to publish carousel: {pub_res}")
+            logger.error(f"Failed to publish carousel: {_redact_secrets(pub_res)}")
             return None
     except Exception as e:
-        logger.error(f"Exception publishing carousel: {e}")
+        logger.error(f"Exception publishing carousel: {_redact_secrets(e)}")
         return None
 
 

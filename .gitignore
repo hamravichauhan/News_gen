@@ -1,10 +1,15 @@
 venv/
 .env
+.env.*
+!.env.example
 __pycache__/
 *.pyc
 downloads/
 instagram_posts/
 data/*.csv
 .DS_Store
-ig_session.json
+ig_session*.json
+*.stale_bak
+*.pem
+*.key
 posted_history_ig.json
