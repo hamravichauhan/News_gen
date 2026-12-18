@@ -1,55 +1,5 @@
 [
   {
-    "title": "Seagate Space and LEAP Partner to Expand Offshore Launch Capabilities",
-    "genre": "ALL",
-    "timestamp": "2026-12-16T18:41:59.534702"
-  },
-  {
-    "title": "You can talk to Muse on Meta\u2019s AI smart glasses now",
-    "genre": "ALL",
-    "timestamp": "2026-12-16T18:41:59.813975"
-  },
-  {
-    "title": "Google scraps plan to force schools to allow AI summaries to use search",
-    "genre": "ALL",
-    "timestamp": "2026-12-16T18:42:00.041459"
-  },
-  {
-    "title": "OpenAI thinks AI agents need to get simpler",
-    "genre": "ALL",
-    "timestamp": "2026-12-16T18:42:00.258695"
-  },
-  {
-    "title": "Photoshop and Lightroom will let you disable generative AI",
-    "genre": "ALL",
-    "timestamp": "2026-12-16T18:42:00.485585"
-  },
-  {
-    "title": "Exodus Dev Says Demo Feedback Will 'Inform Our Work' in the Final Months Before Launch",
-    "genre": "ALL",
-    "timestamp": "2026-12-16T18:42:00.712169"
-  },
-  {
-    "title": "Germany Sends Security Alerts to Keenadu-Infected Android Devices Using the Backdoor Itself",
-    "genre": "ALL",
-    "timestamp": "2026-12-16T18:42:01.106293"
-  },
-  {
-    "title": "The Space Industry\u2019s Next Giant Leap Starts at Purdue",
-    "genre": "ALL",
-    "timestamp": "2026-12-16T18:42:01.496902"
-  },
-  {
-    "title": "Dutch Senate passes tax reform, keeps crypto subject to unrealized gains tax",
-    "genre": "ALL",
-    "timestamp": "2026-12-16T18:42:01.739135"
-  },
-  {
-    "title": "Even Apple can\u2019t make \u2018health age\u2019 a good idea",
-    "genre": "ALL",
-    "timestamp": "2026-12-16T18:42:01.969278"
-  },
-  {
     "title": "Hey Siri 112: What happens if you say this to Siri AI? Read this before trying it.",
     "genre": "ALL",
     "timestamp": "2026-12-16T21:58:27.834177"
@@ -548,5 +498,55 @@
     "title": "Autonomous Submersibles Map Uncharted Hydrothermal Vents at 4,000m Depth",
     "genre": "ALL",
     "timestamp": "2026-12-18T18:29:56.588035"
+  },
+  {
+    "title": "Space Station Festivities",
+    "genre": "ALL",
+    "timestamp": "2026-12-18T20:54:49.276110"
+  },
+  {
+    "title": "Woman accused of shooting at Rihannas home consulted ChatGPT for tips",
+    "genre": "ALL",
+    "timestamp": "2026-12-18T20:54:49.700868"
+  },
+  {
+    "title": "Amazon\u2019s latest streaming sticks are over 50 percent off right now",
+    "genre": "ALL",
+    "timestamp": "2026-12-18T20:54:50.024143"
+  },
+  {
+    "title": "007 First Light is getting a sequel",
+    "genre": "ALL",
+    "timestamp": "2026-12-18T20:54:50.338394"
+  },
+  {
+    "title": "Apache Traffic Server Patches 39 Vulnerabilities, Including Two CVSS 3.1 Flaws Scoring 10.0",
+    "genre": "ALL",
+    "timestamp": "2026-12-18T20:54:50.813984"
+  },
+  {
+    "title": "CISA Flags 21 Flaws Under Active Attack, Including PingAM, Barracuda ESG, and Drupal",
+    "genre": "ALL",
+    "timestamp": "2026-12-18T20:54:51.289020"
+  },
+  {
+    "title": "NASA Announces New Awards for 11 Innovative Aerospace Concepts",
+    "genre": "ALL",
+    "timestamp": "2026-12-18T20:54:51.589232"
+  },
+  {
+    "title": "New Sony Patent Suggests PS6 May Go Even Harder on Ray Tracing",
+    "genre": "ALL",
+    "timestamp": "2026-12-18T20:54:51.883820"
+  },
+  {
+    "title": "Denis Villeneuve Changed Chani\u2019s Role in Dune: Part 3 Because Dune Messiah Had Her 'Get Pregnant and Do Foot Massages'",
+    "genre": "ALL",
+    "timestamp": "2026-12-18T20:54:52.192662"
+  },
+  {
+    "title": "Fans Split as The Witcher 4 Doubles Down on Witcher Schools, Despite Book Author Andrzej Sapkowski Retconning Them",
+    "genre": "ALL",
+    "timestamp": "2026-12-18T20:54:52.516983"
   }
 ]
