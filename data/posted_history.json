@@ -1,155 +1,5 @@
 [
   {
-    "title": "AI models cast doubt on agentic payments gaining traction in 2027",
-    "genre": "ALL",
-    "timestamp": "2026-12-21T21:53:38.462006"
-  },
-  {
-    "title": "Anthropic debuts new models with controversial restrictions on AI research",
-    "genre": "ALL",
-    "timestamp": "2026-12-21T21:53:38.774817"
-  },
-  {
-    "title": "SpaceX Super Heavy Booster Heads to Launch Pad",
-    "genre": "ALL",
-    "timestamp": "2026-12-21T21:53:39.055769"
-  },
-  {
-    "title": "TAC bridge suffers 3rd security breach of 2026 as token plunges 88%",
-    "genre": "ALL",
-    "timestamp": "2026-12-21T21:53:39.351458"
-  },
-  {
-    "title": "Anime is Netflixs $5 billion not-so-secret weapon",
-    "genre": "ALL",
-    "timestamp": "2026-12-21T21:53:39.648107"
-  },
-  {
-    "title": "Why Apple won\u2019t release an iPhone 19 next year",
-    "genre": "ALL",
-    "timestamp": "2026-12-21T21:53:40.010448"
-  },
-  {
-    "title": "The Space Industry\u2019s Next Giant Leap Starts at Purdue",
-    "genre": "ALL",
-    "timestamp": "2026-12-21T21:53:40.408631"
-  },
-  {
-    "title": "What comes next for the Space Development Agency",
-    "genre": "ALL",
-    "timestamp": "2026-12-21T21:53:40.637459"
-  },
-  {
-    "title": "Indian Soonicorn Tracker: List Of India\u2019s Unicorns Of Tomorrow",
-    "genre": "ALL",
-    "timestamp": "2026-12-21T21:53:40.896594"
-  },
-  {
-    "title": "US Congress passes bill to ban prediction market bets on war, death",
-    "genre": "ALL",
-    "timestamp": "2026-12-21T21:53:41.180572"
-  },
-  {
-    "title": "Bank cyber incidents double in Europe as ECB flags AI, crypto risks",
-    "genre": "ALL",
-    "timestamp": "2026-12-21T23:23:20.165153"
-  },
-  {
-    "title": "Nvidia scandal propels Congress to crack down on chip exports",
-    "genre": "ALL",
-    "timestamp": "2026-12-21T23:23:20.891643"
-  },
-  {
-    "title": "EFF's new browser extension strips Google and Bing down to Just the Links",
-    "genre": "ALL",
-    "timestamp": "2026-12-21T23:23:21.210797"
-  },
-  {
-    "title": "ShinyHunters Suspect Accused of Plotting to Kill Former Google Researcher and Ex-Group Member",
-    "genre": "ALL",
-    "timestamp": "2026-12-21T23:23:21.822169"
-  },
-  {
-    "title": "Researcher Chains RCS Attachment Flaw to Zero-Click Code Execution in Google Messages",
-    "genre": "ALL",
-    "timestamp": "2026-12-21T23:23:22.404796"
-  },
-  {
-    "title": "Superconducting Qubits Reach 99.9% Quantum Gate Fidelity",
-    "genre": "ALL",
-    "timestamp": "2026-12-21T23:23:22.740566"
-  },
-  {
-    "title": "Autonomous Submersibles Map Uncharted Hydrothermal Vents at 4,000m Depth",
-    "genre": "ALL",
-    "timestamp": "2026-12-21T23:23:23.099812"
-  },
-  {
-    "title": "Linux 7.4 launches with HDMI 2.1 support for AMD graphics cards",
-    "genre": "ALL",
-    "timestamp": "2026-12-21T23:23:23.535362"
-  },
-  {
-    "title": "More Xbox Elite 3 controller leaks reveal customizable faceplates",
-    "genre": "ALL",
-    "timestamp": "2026-12-21T23:23:23.863252"
-  },
-  {
-    "title": "Ivanti Takes Cloud ITSM Offline After Attackers Use Stolen Credentials to Access Microsoft 365",
-    "genre": "ALL",
-    "timestamp": "2026-12-21T23:23:24.465963"
-  },
-  {
-    "title": "Microsoft Links Ivanti Credential Abuse to Suspected AI-Assisted Storm-3429 Campaign",
-    "genre": "ALL",
-    "timestamp": "2026-12-22T09:53:02.255795"
-  },
-  {
-    "title": "Avengers: Doomsday Is Getting All Kinds of Fan-Made Deleted Scenes Thanks to AI Slop Videos",
-    "genre": "ALL",
-    "timestamp": "2026-12-22T09:53:02.590582"
-  },
-  {
-    "title": "Razorpay\u2019s Pre-IPO Year: When AI Became The Other Side Of The Payments Giant",
-    "genre": "ALL",
-    "timestamp": "2026-12-22T09:53:02.914769"
-  },
-  {
-    "title": "Avengers: Doomsday and Dune 3 Break Hollywood Record for Biggest Combined Death Toll",
-    "genre": "ALL",
-    "timestamp": "2026-12-22T09:53:03.299701"
-  },
-  {
-    "title": "A91 Partners Invests \u20b9250 Cr In Bergner India",
-    "genre": "ALL",
-    "timestamp": "2026-12-22T09:53:03.615674"
-  },
-  {
-    "title": "The Missing Key In India\u2019s Toy Story",
-    "genre": "ALL",
-    "timestamp": "2026-12-22T09:53:03.947274"
-  },
-  {
-    "title": "Apple Patches iPhone Zero-Day Vulnerability Suspected of Exploitation in Targeted Attacks",
-    "genre": "ALL",
-    "timestamp": "2026-12-22T09:53:04.423060"
-  },
-  {
-    "title": "OpenWrt Patches 13-Year-Old Router Web Interface Flaw That Can Give Attackers Root Access",
-    "genre": "ALL",
-    "timestamp": "2026-12-22T09:53:04.908847"
-  },
-  {
-    "title": "U.S. Unseals ShinyHunters Indictment Over Alleged Hacks of More Than 60 Companies",
-    "genre": "ALL",
-    "timestamp": "2026-12-22T09:53:05.388754"
-  },
-  {
-    "title": "ClickDimensions Takes Platform Offline as Hackers Abuse App Secrets Across 18 Tenants",
-    "genre": "ALL",
-    "timestamp": "2026-12-22T09:53:05.867771"
-  },
-  {
     "title": "Anthropic and OpenAI Launch New AI Models With Stronger Offensive Cyber Capabilities",
     "genre": "ALL",
     "timestamp": "2026-12-22T15:37:49.331062"
@@ -498,5 +348,55 @@
     "title": "GTA 6's Lucia and Travis Scott Just Gave Fans a Taste of a GTA Movie",
     "genre": "ALL",
     "timestamp": "2026-12-23T21:45:01.757063"
+  },
+  {
+    "title": "[Update] Unacademy Cofounders Launch AI, Deeptech Fund Longshot Capital",
+    "genre": "ALL",
+    "timestamp": "2026-12-24T09:53:36.168657"
+  },
+  {
+    "title": "Researchers Uncover 40+ Hugging Face Repositories Used to Test Attacks on AI Infrastructure",
+    "genre": "ALL",
+    "timestamp": "2026-12-24T09:53:36.563186"
+  },
+  {
+    "title": "27 Years Since its Launch, LEGO Racers Just Got New Tracks",
+    "genre": "ALL",
+    "timestamp": "2026-12-24T09:53:36.801370"
+  },
+  {
+    "title": "Ather Revs Up In 2026, The AI Funding Boom & More",
+    "genre": "ALL",
+    "timestamp": "2026-12-24T09:53:37.033833"
+  },
+  {
+    "title": "5 unsettling ways AI could change privacy forever",
+    "genre": "ALL",
+    "timestamp": "2026-12-24T09:53:37.284633"
+  },
+  {
+    "title": "Altman says AI models now smarter than people in important ways, calls for regulation",
+    "genre": "ALL",
+    "timestamp": "2026-12-24T09:53:37.547862"
+  },
+  {
+    "title": "Will tech prices fall in 2027? What experts forecast.",
+    "genre": "ALL",
+    "timestamp": "2026-12-24T09:53:37.792797"
+  },
+  {
+    "title": "India\u2019s Data Centre Capacity Up Nearly 5X Since 2020 To 1,800 MW: Govt",
+    "genre": "ALL",
+    "timestamp": "2026-12-24T09:53:38.040590"
+  },
+  {
+    "title": "Singapore police, Tether recover $3.8M in stolen crypto in 6 hours",
+    "genre": "ALL",
+    "timestamp": "2026-12-24T09:53:38.297564"
+  },
+  {
+    "title": "Attackers Exploit 3 Critical Trellix HX Flaws, Including a CVSS 10.0 Command Execution Flaw",
+    "genre": "ALL",
+    "timestamp": "2026-12-24T09:53:38.682765"
   }
 ]
