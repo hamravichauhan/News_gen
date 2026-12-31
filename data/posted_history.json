@@ -1,105 +1,5 @@
 [
   {
-    "title": "The AI race to where?",
-    "genre": "ALL",
-    "timestamp": "2026-12-28T23:34:10.408271"
-  },
-  {
-    "title": "Indie Studio Pre-Releases Game on Roblox to Stay Ahead of AI Clones",
-    "genre": "ALL",
-    "timestamp": "2026-12-28T23:34:10.714998"
-  },
-  {
-    "title": "Bitget Wallet denies breach after discovery of fake AI agent tools",
-    "genre": "ALL",
-    "timestamp": "2026-12-28T23:34:11.052972"
-  },
-  {
-    "title": "The Apple Watch Series 12 is back to its best price ahead of the new year",
-    "genre": "ALL",
-    "timestamp": "2026-12-28T23:34:11.353871"
-  },
-  {
-    "title": "Harry Potter Series Premiere Conjures 46.8 Million Viewers in First 3 Days, Destroying HBO Records",
-    "genre": "ALL",
-    "timestamp": "2026-12-28T23:34:11.687684"
-  },
-  {
-    "title": "Aave approves up to $63M to settle Kelp exploit debt on Ethereum",
-    "genre": "ALL",
-    "timestamp": "2026-12-28T23:34:12.029111"
-  },
-  {
-    "title": "Beyond WhatsApp: Can India Make Cross-App Messaging Work?",
-    "genre": "ALL",
-    "timestamp": "2026-12-28T23:34:12.353733"
-  },
-  {
-    "title": "Vietnam grants first crypto exchange license to SCEX",
-    "genre": "ALL",
-    "timestamp": "2026-12-28T23:34:12.670832"
-  },
-  {
-    "title": "Google Bans Use of Gemini to Crack Encryption Following OpenAI and Anthropic",
-    "genre": "ALL",
-    "timestamp": "2026-12-28T23:34:13.158038"
-  },
-  {
-    "title": "[Update] MeitY Flags Meta\u2019s Automated Takedowns, Seeks Corrective Action",
-    "genre": "ALL",
-    "timestamp": "2026-12-28T23:34:13.476027"
-  },
-  {
-    "title": "The AI race to where?",
-    "genre": "ALL",
-    "timestamp": "2026-12-29T00:50:26.569177"
-  },
-  {
-    "title": "Sony Takes Down AI-Generated Demon Slayer Movie, Creator Responds",
-    "genre": "ALL",
-    "timestamp": "2026-12-29T00:50:26.885941"
-  },
-  {
-    "title": "The best tech of 2026 wasn't the stuff companies wanted me to buy",
-    "genre": "ALL",
-    "timestamp": "2026-12-29T00:50:27.181941"
-  },
-  {
-    "title": "The Space Industry\u2019s Next Giant Leap Starts at Purdue",
-    "genre": "ALL",
-    "timestamp": "2026-12-29T00:50:27.671758"
-  },
-  {
-    "title": "EFF's new browser extension strips Google and Bing down to Just the Links",
-    "genre": "ALL",
-    "timestamp": "2026-12-29T00:50:27.963798"
-  },
-  {
-    "title": "With the Echo Show 16, Amazon finally put a computer in my kitchen",
-    "genre": "ALL",
-    "timestamp": "2026-12-29T00:50:28.702563"
-  },
-  {
-    "title": "React2Shell Attacker Steals LiteLLM Master Key, Creates Virtual Key With $1 Million Budget",
-    "genre": "ALL",
-    "timestamp": "2026-12-29T00:50:29.199819"
-  },
-  {
-    "title": "Hackers Backdoor 9 AdalFlow Releases on PyPI With Stealer That Can Survive Uninstallation",
-    "genre": "ALL",
-    "timestamp": "2026-12-29T00:50:29.688790"
-  },
-  {
-    "title": "CryRaster Hides 64 MB Windows Installer for CryBound RAT in npm Package's SVG Logo",
-    "genre": "ALL",
-    "timestamp": "2026-12-29T00:50:30.179426"
-  },
-  {
-    "title": "Sparkwing is ready for GEO:  First geostationary flight wing completed for SWISSto12\u2019s HummingSat",
-    "genre": "ALL",
-    "timestamp": "2026-12-29T00:50:30.640144"
-  },
-  {
     "title": "What Happens When Security Teams Give AI a Goal Instead of a Task",
     "genre": "ALL",
     "timestamp": "2026-12-29T10:29:36.239120"
@@ -498,5 +398,55 @@
     "title": "2026 NASA Engineering & Safety Center Honor Awards",
     "genre": "ALL",
     "timestamp": "2026-12-30T22:36:19.958906"
+  },
+  {
+    "title": "NSA, CISA Urge Immediate Action on 3 Cryptographic Systems After AI Discoveries",
+    "genre": "ALL",
+    "timestamp": "2026-12-31T10:15:31.043522"
+  },
+  {
+    "title": "AI-Assisted Hackers Abused HaloPSA Ticket API Weeks Before Halo2Shell Disclosure",
+    "genre": "ALL",
+    "timestamp": "2026-12-31T10:15:31.424576"
+  },
+  {
+    "title": "The year AI hacked it all",
+    "genre": "ALL",
+    "timestamp": "2026-12-31T10:15:31.649496"
+  },
+  {
+    "title": "Award-winning author denies his stories are AI-generated",
+    "genre": "ALL",
+    "timestamp": "2026-12-31T10:15:31.876885"
+  },
+  {
+    "title": "Centre Flags Data Risks From Foreign AI Models, Names Homegrown Alternatives",
+    "genre": "ALL",
+    "timestamp": "2026-12-31T10:15:32.100860"
+  },
+  {
+    "title": "NSA names cryptographic algorithms at risk from AI advances",
+    "genre": "ALL",
+    "timestamp": "2026-12-31T10:15:32.311110"
+  },
+  {
+    "title": "Amazons Echo Dot Max is back at its record-low $49.99 \u2014 save 58%",
+    "genre": "ALL",
+    "timestamp": "2026-12-31T10:15:32.539874"
+  },
+  {
+    "title": "Google Rolls Out Post-Quantum TLS Protection for Supported Android 12 and Newer Devices",
+    "genre": "ALL",
+    "timestamp": "2026-12-31T10:15:32.896149"
+  },
+  {
+    "title": "Zoho Customer Records Copied After Hackers Breach Employee Accounts",
+    "genre": "ALL",
+    "timestamp": "2026-12-31T10:15:33.107018"
+  },
+  {
+    "title": "Bitcoin dev stands by Waystone compromise despite NSA warning",
+    "genre": "ALL",
+    "timestamp": "2026-12-31T10:15:33.321063"
   }
 ]
